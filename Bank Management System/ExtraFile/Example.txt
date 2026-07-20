@@ -1,0 +1,102 @@
+========================================
+      BANK MANAGEMENT SYSTEM
+========================================
+Press Enter to Continue...
+
+        --- MAIN MENU ---
+        1. New Account
+        2. Deposit Amount
+        3. Withdraw Amount
+        4. Balance Enquiry
+        5. All Account Holders
+        6. Close an Account
+        7. Modify an Account
+        8. Exit
+        Select Option (1-8) : 1
+
+--- Create New Account ---
+Enter Account Number : 201
+Enter Account Holder Name : Swopnil Sharma
+Enter Account Type [C/S] : S
+Enter Initial Deposit (minimum 500) : 1500
+
+Account Created Successfully!
+
+        Select Option (1-8) : 1
+
+--- Create New Account ---
+Enter Account Number : 202
+Enter Account Holder Name : Aarav Mehta
+Enter Account Type [C/S] : C
+Enter Initial Deposit (minimum 1000) : 5000
+
+Account Created Successfully!
+
+        Select Option (1-8) : 5
+
+--- All Account Holders ---
+Acc No         Name                     Type      Balance
+-------------------------------------------------------
+201            Swopnil Sharma           S         1500.00
+202            Aarav Mehta              C         5000.00
+
+        Select Option (1-8) : 2
+
+--- Deposit Amount ---
+Enter Account Number : 201
+Enter Amount to Deposit : 500
+Deposited 500.00. New Balance : 2000.00
+
+        Select Option (1-8) : 4
+
+--- Balance Enquiry ---
+Enter Account Number : 201
+Account Number  : 201
+Holder Name     : Swopnil Sharma
+Account Type    : S
+Balance         : 2000.00
+
+        Select Option (1-8) : 3
+
+--- Withdraw Amount ---
+Enter Account Number : 201
+Enter Amount to Withdraw : 200
+Withdrawn 200.00. New Balance : 1800.00
+
+        Select Option (1-8) : 4
+
+--- Balance Enquiry ---
+Enter Account Number : 201
+Balance : 1800.00   ✅ updated after withdrawal
+
+        Select Option (1-8) : 7
+
+--- Modify Account ---
+Enter Account Number to Modify : 201
+Name [Swopnil Sharma] : Swopnil Kumar    ← name changed
+Type [S] (C/S) :                         ← pressed Enter, kept S
+Account updated successfully.
+
+        Select Option (1-8) : 5
+
+Acc No         Name                     Type      Balance
+-------------------------------------------------------
+201            Swopnil Kumar            S         1800.00   ✅ name updated
+202            Aarav Mehta              C         5000.00
+
+        Select Option (1-8) : 6
+
+--- Close Account ---
+Enter Account Number to Delete : 202
+Are you sure you want to delete account 202? [Y/N] : Y
+Account deleted successfully.
+
+        Select Option (1-8) : 5
+
+Acc No         Name                     Type      Balance
+-------------------------------------------------------
+201            Swopnil Kumar            S         1800.00   ✅ 202 gone
+
+        Select Option (1-8) : 8
+
+Thanks for using Bank Management System. Goodbye!
